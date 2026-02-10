@@ -1,0 +1,70 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #141414;
+  padding: 15px 40px;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e50914;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #e50914;
+}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #1c1c1c;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: #fff;
+  outline: none;
+  padding: 6px;
+  font-size: 0.9rem;
+  width: 200px;
+}
+
+.search-box button {
+  background: transparent;
+  border: none;
+  color: #e50914;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+
+.booking-summary {
+  background: #222;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
