@@ -1,16 +1,19 @@
 import React, { useState } from "react";
 
-const BookingForm = ({ movie }) => {
+const BookingForm = ({ movie, onBooking }) => {
   const [name, setName] = useState("");
   const [seats, setSeats] = useState(1);
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    onBooking({ name, seats: Number(seats), movieTitle: movie.title });
     alert(`🎟️ Booked ${seats} seats for ${movie.title} by ${name}`);
+    setName("");
+    setSeats(1);
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form className="booking-form" onSubmit={handleSubmit}>
       <input
         type="text"
         placeholder="Your Name"
